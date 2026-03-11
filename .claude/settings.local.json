@@ -1,0 +1,23 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(chmod:*)",
+      "Bash(echo:*)",
+      "Bash(python scripts/extract_references.py:*)",
+      "Bash(python3:*)",
+      "WebFetch(domain:www.forbes.com)",
+      "WebFetch(domain:www.sportsvisio.com)",
+      "WebFetch(domain:www.oneusefulthing.org)",
+      "Bash(echo '{\"model\":{\"display_name\":\"Opus 4.6\"},\"context_window\":{\"used_percentage\":25,\"remaining_percentage\":75},\"cwd\":\"/Users/hungmuhamath/projects\"}' | bash /Users/hungmuhamath/.claude/statusline-command.sh 2>&1)",
+      "Bash(which jq:*)",
+      "Bash(/usr/local/opt/jq/bin/jq --version)",
+      "Read(//usr/local/opt/jq/**)",
+      "Bash(/usr/local/bin/jq --version)",
+      "WebSearch",
+      "WebFetch(domain:www.glassdoor.com)",
+      "WebFetch(domain:www.myrocketcareer.com)",
+      "WebFetch(domain:careers.rocket.com)",
+      "Bash(git add:*)"
+    ]
+  }
+}
